@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>סדנת עיסוי זוגית - TOUCH & SOUL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Assistant', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), 
+                        url('couples-massage-1.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .gradient-text {
+            background: linear-gradient(to left, #e11d48, #be123c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-white text-stone-800">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/70 backdrop-blur-lg border-b border-stone-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tight text-stone-700">TOUCH <span class="text-rose-600">&</span> SOUL</div>
+            <nav class="hidden md:flex gap-8 font-semibold text-stone-600">
+                <a href="#details" class="hover:text-rose-600 transition">מה נגלה?</a>
+                <a href="#reviews" class="hover:text-rose-600 transition">המלצות</a>
+                <a href="https://wa.me/972528556664" target="_blank" class="bg-rose-600 text-white px-6 py-2 rounded-full hover:bg-rose-700 transition shadow-md">דברו איתי</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 text-center md:text-right flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-3/5 space-y-8">
+                <div class="inline-block px-4 py-1 bg-rose-50 text-rose-700 rounded-full text-sm font-bold tracking-wide uppercase">
+                    חוויה אינטימית | קריית השרון, נתניה
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-stone-900 leading-tight">
+                    מה בני הזוג שלכם היו רוצים שתעשו להם... <br> 
+                    <span class="gradient-text">ולא יודעים איך לבקש?</span>
+                </h1>
+                <p class="text-2xl text-stone-600 font-light leading-relaxed">
+                    סדנת עיסוי זוגית שובבה, מקרבת ומפתיעה שתלמד אתכם לגעת נכון... במקומות הנכונים 😉
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                    <a href="https://wa.me/972528556664" target="_blank" class="bg-green-600 text-white px-10 py-4 rounded-2xl text-lg font-bold shadow-xl hover:bg-green-700 transition transform hover:scale-105 text-center flex items-center justify-center gap-2">
+                         שלחו הודעה בוואטסאפ
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-2/5 relative">
+                <img src="couples-massage-1.jpg" alt="זוג בסדנה זוגית" class="relative rounded-3xl shadow-2xl object-cover h-[500px] w-full border-4 border-white">
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section id="details" class="py-24 bg-rose-50/30">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-stone-900">לא סדנה רגילה. חוויה.</h2>
+            <div class="grid md:grid-cols-3 gap-6 mb-16 text-center">
+                <div class="bg-white p-6 rounded-2xl soft-shadow">
+                    <span class="text-3xl mb-2">🕒</span><br>
+                    <span class="font-bold">3 שעות של קסם</span><br>
+                    <span class="text-sm text-stone-500">החל מהשעה 20:00</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl soft-shadow">
+                    <span class="text-3xl mb-2">☕</span><br>
+                    <span class="font-bold">כיבוד קליל ופינוקים</span><br>
+                    <span class="text-sm text-stone-500">שתייה חמה ומתוקים</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl soft-shadow">
+                    <span class="text-3xl mb-2">💰</span><br>
+                    <span class="font-bold">400 ש"ח לזוג</span><br>
+                    <span class="text-sm text-stone-500">חוויה של פעם בחיים</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-stone-900 text-center text-stone-400 text-sm">
+        <p>© 2024 TOUCH & SOUL | קריית השרון, נתניה | 052-8556664</p>
+    </footer>
+
+</body>
+</html>
